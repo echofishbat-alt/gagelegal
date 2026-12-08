@@ -233,6 +233,11 @@
   .ind-list li:not(:last-child)::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--brass);margin:0 22px}
   @media(max-width:560px){.ind-list li:not(:last-child)::after{margin:0 14px}}
 
+  /* ---- Fees ---- */
+  .fees{background:var(--paper)}
+  .fees .ind-lead{margin-bottom:20px}
+  .fees-body{margin:0;max-width:56ch;color:#26342C;padding-top:22px;border-top:1px solid var(--line)}
+
   /* ---- Contact ---- */
   .contact{background:var(--paper)}
   .contact-card{
@@ -342,6 +347,7 @@
         <a href="#about">About</a>
         <a href="#matters">Work</a>
         <a href="#contact">Contact</a>
+        <a href="https://buy.stripe.com/14A3cw2o524pfx16jrgw000" rel="noopener">Pay an invoice</a>
       </nav>
       <a class="nav-call" href="tel:+19095064423">(909) 506-4423</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navmenu" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -361,6 +367,7 @@
         <p class="lede">Practical legal solutions for individuals and small business — handled directly, by the attorney you actually hired.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="tel:+19095064423">Call direct &middot; (909) 506-4423</a>
+          <a class="btn btn-ghost" href="mailto:jgage@gagelegal.com">Email</a>
           <a class="btn btn-ghost" href="#matters">See representative matters</a>
         </div>
         <div class="hero-meta">
@@ -388,6 +395,7 @@
           <div class="about-body">
             <p class="first">Born in Los Angeles. Pomona College, 1990. UCLA Law, 1995. Admitted to the State Bar of California, and in practice here ever since.</p>
             <p>For years I practiced in Beverly Hills and Century City — where much of Southern California's most demanding legal work gets done — and I've carried that standard into a practice built for individuals and small business.</p>
+            <p>The practice covers business disputes and litigation, contracts and company formation, trademarks, collections, and estate planning and probate.</p>
             <p>The work is practical and direct: I take the matter you bring me, tell you plainly where you stand, and handle it myself — no layers, no handoffs, no junior associate you've never met. That's why clients come with one problem —</p>
             <blockquote class="pullquote">&ldquo;and usually stay.&rdquo;</blockquote>
           </div>
@@ -404,14 +412,12 @@
       <div class="sec-inner rail-light">
         <p class="eyebrow">Representative Matters</p>
         <h2>The work itself.</h2>
-        <p class="matters-lead">A practice is best described by what it has handled. A sample, drawn from closed matters:</p>
+        <p class="matters-lead">A practice is best described by what it has handled. A sample:</p>
         <ul class="matter-list">
-          <li><span class="m-k">Cross-border commercial dispute</span>Represented a foreign corporation against a California company &mdash; judgment at trial, affirmed on appeal, then enforced.</li>
-          <li><span class="m-k">Trademark portfolio</span>Prosecuted multiple federal marks for apparel and consumer-goods companies, answered USPTO office actions, and resolved a competing-mark dispute by settlement and assignment.</li>
-          <li><span class="m-k">International brand work</span>Structured trademark, licensing, and production agreements, coordinating rights with overseas trademark owners.</li>
-          <li><span class="m-k">Secured transactions</span>Perfected security interests in consigned jewelry inventory across several U.S. states and Canada.</li>
-          <li><span class="m-k">Contested probate</span>Removal of a personal representative and a dispute over ownership of estate property.</li>
-          <li><span class="m-k">Outside counsel</span>Formation, commercial agreements, a landlord dispute, and immigration for the owner of a closely held business.</li>
+          <li><span class="m-k">Trial and collection</span>A shoe manufacturer in Mexico shipped an order to a California company. The company took the shoes and did not pay. I tried the case in Los Angeles, won a judgment against the company and against its owner personally, and stayed on it until it was paid.</li>
+          <li><span class="m-k">Contested estate</span>The only beneficiary of an estate could not get an accounting from the executor. The court removed him and put her choice in his place. Three months later it entered a judgment of more than $1.1 million against him for what had been taken from the estate.</li>
+          <li><span class="m-k">Dispute settled without a lawsuit</span>A factory in Mexico made shoes for a California brand that was closing down. The brand owed about $250,000, claimed defects months after accepting the shoes, and offered $75,000. A week after the factory hired me, the brand signed an agreement to pay $235,000. No lawsuit was filed.</li>
+          <li><span class="m-k">Consignment</span>Jewelry makers who place their goods in stores on consignment can lose them to the store&rsquo;s lender if the store fails. For more than ten years I have set up the agreements, filings and notices that put the maker first, with national retail chains in the United States and Canada.</li>
         </ul>
       </div>
     </div>
@@ -452,9 +458,20 @@
           <div class="reveal">
             <p class="k">Practical</p>
             <h3>Built to resolve</h3>
-            <p>Thirty years of doing the work means solutions aimed at the outcome, not the billing clock.</p>
+            <p>Thirty years of doing the work means knowing which fights are worth having and how to finish them.</p>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEES -->
+  <section class="fees" id="fees">
+    <div class="wrap">
+      <div class="sec-inner rail-light">
+        <p class="eyebrow">Fees</p>
+        <p class="ind-lead" style="max-width:28ch">You know the terms before the work starts.</p>
+        <p class="fees-body">Every engagement begins with a written fee agreement. Invoices go out monthly and show the work done, entry by entry, so you can see what you are paying for. Invoices can be paid online: <a href="https://buy.stripe.com/14A3cw2o524pfx16jrgw000" rel="noopener">pay an invoice</a>.</p>
       </div>
     </div>
   </section>
